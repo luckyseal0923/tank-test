@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Tank Battle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- 主遊戲畫布 -->
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- UI 覆蓋層 -->
+        <div id="ui-layer">
+            <div id="top-bar">
+                <div class="stat">❤ <span id="healthValue">100</span>%</div>
+                <div class="stat">Level <span id="levelValue">1</span></div>
+                <div class="stat">Score: <span id="scoreValue">0</span></div>
+            </div>
+        </div>
+
+        <!-- 主選單 / 結束畫面 -->
+        <div id="menu-overlay" class="overlay">
+            <div class="glass-panel">
+                <h1 id="menu-title">Neon Tanks</h1>
+                <p id="menu-subtitle">W A S D 控制移動，滑鼠瞄準與射擊</p>
+                <div class="stats-summary" id="stats-summary" style="display: none;">
+                    <div>Score: <span id="final-score">0</span></div>
+                    <div>Level: <span id="final-level">1</span></div>
+                </div>
+                <button id="start-button">START GAME</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 載入腳本 (順序很重要) -->
+    <script src="src/Input.js"></script>
+    <script src="src/Entity.js"></script>
+    <script src="src/Obstacle.js"></script>
+    <script src="src/Particle.js"></script>
+    <script src="src/Bullet.js"></script>
+    <script src="src/Tank.js"></script>
+    <script src="src/Enemy.js"></script>
+    <script src="src/Game.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
